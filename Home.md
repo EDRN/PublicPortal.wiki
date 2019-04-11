@@ -2,3 +2,4 @@ Welcome to the documentation for the [EDRN](https://edrn.nci.nih.gov/) Public Po
 
 # Documents
 
+* [Updating the Portal Logo](../Updating-the-Portal-Logo)
