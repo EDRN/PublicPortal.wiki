@@ -33,7 +33,7 @@ For this approach to work, you update the image file of "edrn-luggage.png" and t
 6. Back in the ZMI, click "plone_view_customizations".
 7. Click the "Contents" tab.
 8. Click "zope.interface.interface-edrn.logo".
-9. In the text area, provide new parameter values in the "tal:attributes" entry for the "src" attribute for the "<img>" element. You can use any parameter name and value you like so long as they're new.
+9. In the text area, provide new parameter values in the "tal:attributes" entry for the "src" attribute for the "img" element. You can use any parameter name and value you like so long as they're new.
 10. Click "Save Changes"
 
 ## Image Guidelines
